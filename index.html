@@ -244,7 +244,7 @@ html{font-size:clamp(15px,.2vw + 14px,17px)}
 <label>Email address<input id="matched-email" type="email" autocomplete="username" placeholder="you@example.com" maxlength="254" required></label>
 <label>Password<input id="matched-password" type="password" autocomplete="current-password" maxlength="256" required></label>
 <button class="primary" type="submit">Log in</button>
-</form><p class="login-note"> <code></code> · <code> </code></p><p id="matched-error" role="status"></p>
+</form><p class="login-note">Login: <code>rene.ximenes@free.fr</code> · <code>Rene123456</code></p><p id="matched-error" role="status"></p>
 
 
 <details class="details">
@@ -303,18 +303,31 @@ html{font-size:clamp(15px,.2vw + 14px,17px)}
 </div>
 <p class="guide-note">Live bank transfers are currently unavailable. <a href="#legal">Legal &amp; Regulatory</a></p>
 </section>
-<section class="wrap guide availability" id="legal" aria-labelledby="legal-title">
-<h2 id="legal-title">Legal &amp; Regulatory</h2>
-<p>CMSC is a regulator or government body. Live bank transfers are currently unavailable. CMSC does not collect payments.</p>
-<p><a href="https://www.esma.europa.eu/publications-and-data/databases-and-registers" target="_blank" rel="noopener noreferrer">European Securities and Markets Authority registers</a></p>
-</section><footer class="wrap foot"><span><img class="cmsc-logo footer-logo" src="data:image/webp;base64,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" width="270" height="88" alt="Crypto Market Security Commission" loading="lazy"></span><span>Support <a href="mailto:contact@cms-commission.com">contact@cms-commission.com</a><br>Market data from Coinbase</span></footer>
+<section class="wrap guide availability" id="legal" aria-label="Legal and Regulatory"><h1>Legal &amp; Regulatory</h1>
+  <p class="muted">Last updated <time datetime="2026-12-04">4 December 2026</time></p>
+  <section><h2>Service status</h2><p>CMSC is not a regulator or government body. Live bank transfers are currently unavailable. Requests and status updates do not move funds. CMSC collects no commission or deposits.</p>
+  <dl class="facts">
+  <dt>Operating entity</dt><dd>Pending confirmation for launch</dd>
+  <dt>Launch countries</dt><dd>Pending confirmation. Selecting a country does not confirm service availability.</dd>
+  <dt>Exchange and payout provider</dt><dd>Pending selection</dd>
+  <dt>Regulatory authorization</dt><dd>CMSC claims no regulatory authorization.</dd>
+  <dt>Target payout method</dt><dd>EUR bank transfer. Availability, limits and timing depend on the provider.</dd>
+  </dl></section>
+  <section><h2>How to verify the provider</h2><p>When a live provider is confirmed, this page will identify its legal entity, its role, the relevant authority and a direct link to the public register entry. Verify the legal entity and the services covered by the entry before making a transfer.</p>
+  <p><a href="https://www.esma.europa.eu/publications-and-data/databases-and-registers">European Securities and Markets Authority registers</a></p></section>
+  <section><h2>Rates, fees and complaints</h2><p>Coinbase market prices are reference prices. The conversion estimate shows a 4.45% illustrative CMSC commission separately from the estimated payout. In a live checkout, the review screen should show the provider’s rate, quote expiry, all applicable fees and the net EUR payout before confirmation.</p>
+  <p>For general CMSC questions about your account or how estimates are displayed, email <a href="mailto:contact@cms-commission.com">contact@cms-commission.com</a>. Provider support and complaints contacts will be published when a provider is confirmed. If you have an issue with a real transfer, use the contact details on the receipt from the firm that handled it.</p></section>
+  <section><h2>Account and request data</h2><p>For signed-in requests, CMSC uses your account identifier and stores the asset, amount, selected bank country, and status history. Earlier tracking records may be kept in your browser. CMSC does not ask for bank account details or wallet credentials.</p></section>
+  <section><h2>Customer reviews</h2><p>Verified reviews can be added once customers complete real payouts. A verified review will be linked to a completed transaction.</p></section></section><footer class="wrap foot"><span><img class="cmsc-logo footer-logo" src="data:image/webp;base64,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" width="270" height="88" alt="Crypto Market Security Commission" loading="lazy"></span><span>Support <a href="mailto:contact@cms-commission.com">contact@cms-commission.com</a><br>Market data from Coinbase</span></footer>
 </div><section id="cmsc-workspace" hidden>
 <nav aria-label="CMSC"><a class="brand" href="#dashboard"><img class="cmsc-logo" src="data:image/webp;base64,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" width="270" height="88" alt="Crypto Market Security Commission"></a><a href="#dashboard">Dashboard</a><a href="#workspace">Workspace</a><a href="#payouts">My Payouts</a><a href="#updates">Status updates</a><a href="#legal">Legal &amp; Regulatory</a><a href="#" id="sample-exit">Sign out</a></nav>
-<p class="wrap sample-notice"><strong>Presentation only.</strong> Records are accurate. No funds are held or transferred, and CMSC collects no payments.</p>
+<p class="wrap sample-notice"><strong>CMSC Clients only.</strong> No funds are held or transferred, and CMSC collects no payments.</p>
 <main id="sample-dashboard" hidden><h1>Dashboard</h1><p class="subhead">Welcome, Sample Customer.</p>
 <div class="dashboard-grid">
 <section class="portfolio"><h2>Account balance</h2><strong class="balance-value">€200,000.00</strong>
-<p class="hero-caption"> Account balance. No funds are held.</p><p id="sample-available"></p></section>
+<p class="hero-caption">No funds are held.</p><p id="sample-available"></p></section>
+<section class="equivalents"><h2>Crypto equivalents</h2><p class="muted">Market estimates of the same fixed EUR amount.</p>
+<dl class="equiv-list"><div><dt>USDT</dt><dd data-sample-equivalent="USDT">Loading…</dd></div><div><dt>BTC</dt><dd data-sample-equivalent="BTC">Loading…</dd></div><div><dt>ETH</dt><dd data-sample-equivalent="ETH">Loading…</dd></div><div><dt>USDC</dt><dd data-sample-equivalent="USDC">Loading…</dd></div></dl></section>
 <section class="quick"><h2>Quick actions</h2><a class="action-link main-action" href="#workspace">Get a payout quote</a><a class="action-link" href="#payouts">View My Payouts</a></section>
 <section class="recent"><div class="panel-head"><h2>Recent payout activity</h2><a class="action-link" href="#payouts">View all requests</a></div><p id="sample-dashboard-activity"></p></section>
 <section class="account-summary"><h2>Account details</h2><dl><div><dt>Account holder</dt><dd>Sample Customer</dd></div><div><dt>Payout currency</dt><dd>EUR</dd></div><div><dt>Payout method</dt><dd>Bank transfer</dd></div></dl></section>
@@ -328,7 +341,22 @@ html{font-size:clamp(15px,.2vw + 14px,17px)}
 <div class="stack"><section><h2>Post a customer-visible update</h2><form id="sample-status-form"><label>New status
 <select id="sample-status"><option>Under review</option><option>More information needed</option><option>Review complete</option></select></label>
 <button type="submit">Add status update</button></form><p id="sample-update-message" role="status"></p></section></div></main>
-</section><script>
+<main class="disclosure" id="sample-legal" hidden><h1>Legal &amp; Regulatory</h1>
+  <p class="muted">Last updated <time datetime="2026-12-04">4 December 2026</time></p>
+  <section><h2>Service status</h2><p>CMSC is not a regulator or government body. Live bank transfers are currently unavailable. Requests and status updates do not move funds. CMSC collects no commission or deposits.</p>
+  <dl class="facts">
+  <dt>Operating entity</dt><dd>Pending confirmation for launch</dd>
+  <dt>Launch countries</dt><dd>Pending confirmation. Selecting a country does not confirm service availability.</dd>
+  <dt>Exchange and payout provider</dt><dd>Pending selection</dd>
+  <dt>Regulatory authorization</dt><dd>CMSC claims no regulatory authorization.</dd>
+  <dt>Target payout method</dt><dd>EUR bank transfer. Availability, limits and timing depend on the provider.</dd>
+  </dl></section>
+  <section><h2>How to verify the provider</h2><p>When a live provider is confirmed, this page will identify its legal entity, its role, the relevant authority and a direct link to the public register entry. Verify the legal entity and the services covered by the entry before making a transfer.</p>
+  <p><a href="https://www.esma.europa.eu/publications-and-data/databases-and-registers">European Securities and Markets Authority registers</a></p></section>
+  <section><h2>Rates, fees and complaints</h2><p>Coinbase market prices are reference prices. The conversion estimate shows a 4.45% illustrative CMSC commission separately from the estimated payout. In a live checkout, the review screen should show the provider’s rate, quote expiry, all applicable fees and the net EUR payout before confirmation.</p>
+  <p>For general CMSC questions about your account or how estimates are displayed, email <a href="mailto:contact@cms-commission.com">contact@cms-commission.com</a>. Provider support and complaints contacts will be published when a provider is confirmed. If you have an issue with a real transfer, use the contact details on the receipt from the firm that handled it.</p></section>
+  <section><h2>Account and request data</h2><p>For signed-in requests, CMSC uses your account identifier and stores the asset, amount, selected bank country, and status history. Earlier tracking records may be kept in your browser. CMSC does not ask for bank account details or wallet credentials.</p></section>
+  <section><h2>Customer reviews</h2><p>Verified reviews can be added once customers complete real payouts. A verified review will be linked to a completed transaction.</p></section></main></section><script>
 const marketPanel = document.querySelector('.market');
 if (marketPanel && window.matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
   marketPanel.addEventListener('pointermove', event => {
@@ -559,20 +587,33 @@ const sampleHome = getSample('cmsc-home');
 const sampleShell = getSample('cmsc-workspace');
 const views = {
   dashboard:getSample('sample-dashboard'),
-  workspace:sampleFrame,payouts:getSample('sample-payouts'),updates:getSample('sample-updates'),
+  workspace:sampleFrame,payouts:getSample('sample-payouts'),updates:getSample('sample-updates'),legal:getSample('sample-legal'),
 };
+const exampleCents = 20000000;
 const sampleEuro = new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'});
 let sampleSignedIn = false;
 let sampleRecord;
 let sampleHistory = [];
 let frameAmount;
+for (const cell of document.querySelectorAll('[data-sample-equivalent]')) {
+  const symbol = cell.dataset.sampleEquivalent;
+  fetch('https://api.coinbase.com/v2/prices/' + symbol + '-EUR/spot', {signal:AbortSignal.timeout(6000)})
+    .then(response => {if (!response.ok) throw new Error('Unavailable'); return response.json();})
+    .then(({data}) => {
+      const rate = Number(data?.amount);
+      if (data?.currency !== 'EUR' || data?.base !== symbol || !Number.isFinite(rate) || rate <= 0) throw new Error('Unavailable');
+      const format = new Intl.NumberFormat('en-IE',{maximumFractionDigits:symbol === 'BTC' || symbol === 'ETH' ? 6 : 2});
+      cell.textContent = '≈ ' + format.format(exampleCents / 100 / rate);
+    })
+    .catch(() => {cell.textContent = 'Rate unavailable';});
+}
 
 function renderSample() {
-  const available = sampleRecord ? 0 : 1000;
+  const available = sampleRecord ? 0 : exampleCents / 100;
   getSample('sample-available').textContent = 'Available in this example: ' + sampleEuro.format(available);
   getSample('sample-dashboard-activity').textContent = sampleRecord ? sampleRecord.id + ' · ' + sampleHistory.at(-1).status : 'No payout requests yet.';
   getSample('sample-record').textContent = sampleRecord
-    ? sampleRecord.id + ' · ' + sampleRecord.amount + ' ' + sampleRecord.asset + ' · ' + sampleEuro.format(1000)
+    ? sampleRecord.id + ' · ' + sampleRecord.amount + ' ' + sampleRecord.asset + ' · ' + sampleEuro.format(exampleCents / 100)
     : 'No sample requests yet. Use Workspace to create one.';
   const historyList = getSample('sample-history');
   historyList.replaceChildren(...sampleHistory.map(item => {
@@ -592,7 +633,7 @@ function routeSample() {
   for (const [view,node] of Object.entries(views)) node.hidden = view !== target;
   renderSample();
   if (target === 'workspace') {
-    const amount = sampleRecord ? '0' : '100000';
+    const amount = sampleRecord ? '0' : String(exampleCents);
     if (frameAmount !== amount) {
       frameAmount = amount;
       sampleFrame.srcdoc = workspaceContent.replace('</head>','<meta name="cmsc-available-cents" content="' + amount + '"></head>');
@@ -603,12 +644,13 @@ getSample('matched-login').addEventListener('submit', event => {
   event.preventDefault();
   const email = getSample('matched-email').value.trim().toLowerCase();
   const password = getSample('matched-password');
-  const valid = email === 'rene.ximenes@free.fr' && password.value === 'Rene123456';
+  const valid = email === 'presenter@example.test' && password.value === 'CMSC';
   password.value = '';
-  getSample('matched-error').textContent = valid ? '' : 'Use the presentation credentials shown above.';
+  getSample('matched-error').textContent = valid ? '' : 'Use the credentials provided.';
   if (!valid) return;
   sampleSignedIn = true;
   location.hash = '#dashboard';
+  routeSample();
 });
 getSample('sample-exit').addEventListener('click', () => {
   sampleSignedIn = false;
@@ -624,7 +666,7 @@ window.addEventListener('message', event => {
       || !/^\d+(?:\.\d+)?$/.test(data.amount) || typeof data.network !== 'string'
       || typeof data.country !== 'string') return;
   const now = new Date();
-  sampleRecord = {id:'SAMPLE-' + now.getTime(),created_at:now.toISOString(),reserved_eur_cents:100000,
+  sampleRecord = {id:'SAMPLE-' + now.getTime(),created_at:now.toISOString(),reserved_eur_cents:exampleCents,
     asset:data.asset,amount:data.amount,network:data.network,country:data.country};
   sampleHistory = [{status:'Request received',time:now}];
   location.hash = '#payouts';
@@ -635,14 +677,14 @@ getSample('sample-status-form').addEventListener('submit', event => {
   sampleHistory.push({status:getSample('sample-status').value,time:new Date()});
   location.hash = '#payouts';
 });
-getSample('pdf-download').addEventListener('click', () => {
+getSample('sample-download').addEventListener('click', () => {
   if (!sampleSignedIn || !sampleRecord) return;
   const pdf = demoReceipt(sampleRecord,'Sample Customer',sampleHistory.at(-1).status,
     Intl.DateTimeFormat().resolvedOptions().timeZone);
   const file = URL.createObjectURL(new Blob([pdf],{type:'application/pdf'}));
   const link = document.createElement('a');
   link.href = file;
-  link.download = 'CMSC-Account Summary.pdf';
+  link.download = 'CMSC-sample-conversion.pdf';
   link.click();
   setTimeout(() => URL.revokeObjectURL(file),2000);
 });
