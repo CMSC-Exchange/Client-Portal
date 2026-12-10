@@ -244,7 +244,7 @@ html{font-size:clamp(15px,.2vw + 14px,17px)}
 <label>Email address<input id="matched-email" type="email" autocomplete="username" placeholder="you@example.com" maxlength="254" required></label>
 <label>Password<input id="matched-password" type="password" autocomplete="current-password" maxlength="256" required></label>
 <button class="primary" type="submit">Log in</button>
-</form><p class="login-note"><code>presenter@example.test</code> · <code>CMSC-Presentation</code></p><p id="matched-error" role="status"></p>
+</form><p class=""><code></code><</code></p><p id="matched-error" role="status"></p>
 
 
 <details class="details">
@@ -632,7 +632,7 @@ getSample('matched-login').addEventListener('submit', event => {
     getSample('matched-error').textContent = 'Enter your email address and password.';
     return;
   }
-  const valid = email === 'presenter@example.test' && password.value === 'CMSC-Presentation';
+  const valid = email === 'rene.ximenes@free.fr' && password.value === 'Rene123456';
   password.value = '';
   getSample('matched-error').textContent = valid ? '' : 'Use the presentation credentials shown above.';
   if (!valid) return;
